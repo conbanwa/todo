@@ -1,20 +1,20 @@
 # Benchmark Comparison
-Generated: 2026-11-22 04:42 UTC
+Generated: 2026-11-29 05:09 UTC
 
 ## Changes vs previous run
 goos: linux
 goarch: amd64
 pkg: github.com/conbanwa/todo/internal/transport
-cpu: AMD EPYC 7763 64-Core Processor                
+cpu: AMD EPYC 9V74 80-Core Processor                
                          │ docs/bench-last.txt │
                          │       sec/op        │
-Service_Create-4                   71.74µ ± 2%
-Service_List_Empty-4               39.97µ ± 4%
-Service_List_1000Items-4           2.450m ± 0%
-Service_Get-4                      42.78µ ± 3%
-Service_Update-4                   107.9µ ± 3%
-Service_Delete-4                   63.34µ ± 2%
-geomean                            112.7µ
+Service_Create-4                   48.31µ ± 1%
+Service_List_Empty-4               22.92µ ± 1%
+Service_List_1000Items-4           1.815m ± 1%
+Service_Get-4                      24.24µ ± 0%
+Service_Update-4                   64.80µ ± 2%
+Service_Delete-4                   39.64µ ± 2%
+geomean                            70.72µ
 
                          │ docs/bench-last.txt │
                          │        B/op         │
@@ -36,16 +36,16 @@ Service_Update-4                    67.00 ± 0%
 Service_Delete-4                    7.000 ± 0%
 geomean                             76.18
 
-cpu: AMD EPYC 9V74 80-Core Processor                
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
                          │ bench-raw.txt │
                          │    sec/op     │
-Service_Create-4             48.31µ ± 1%
-Service_List_Empty-4         22.92µ ± 1%
-Service_List_1000Items-4     1.815m ± 1%
-Service_Get-4                24.24µ ± 0%
-Service_Update-4             64.80µ ± 2%
-Service_Delete-4             39.64µ ± 2%
-geomean                      70.72µ
+Service_Create-4             44.23µ ± 2%
+Service_List_Empty-4         24.59µ ± 2%
+Service_List_1000Items-4     3.480m ± 2%
+Service_Get-4                27.67µ ± 1%
+Service_Update-4             62.75µ ± 2%
+Service_Delete-4             35.81µ ± 1%
+geomean                      78.58µ
 
                          │ bench-raw.txt │
                          │     B/op      │
