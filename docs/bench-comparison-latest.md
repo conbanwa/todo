@@ -1,20 +1,20 @@
 # Benchmark Comparison
-Generated: 2026-12-13 11:18 UTC
+Generated: 2026-12-20 03:20 UTC
 
 ## Changes vs previous run
 goos: linux
 goarch: amd64
 pkg: github.com/conbanwa/todo/internal/transport
-cpu: INTEL(R) XEON(R) PLATINUM 8573C
+cpu: AMD EPYC 9V74 80-Core Processor                
                          │ bench-raw.txt │
                          │    sec/op     │
-Service_Create-4             37.56µ ± 1%
-Service_List_Empty-4         20.49µ ± 2%
-Service_List_1000Items-4     2.944m ± 1%
-Service_Get-4                23.38µ ± 7%
-Service_Update-4             52.64µ ± 2%
-Service_Delete-4             30.81µ ± 2%
-geomean                      66.42µ
+Service_Create-4             47.70µ ± 1%
+Service_List_Empty-4         22.84µ ± 1%
+Service_List_1000Items-4     1.812m ± 0%
+Service_Get-4                23.52µ ± 2%
+Service_Update-4             63.22µ ± 2%
+Service_Delete-4             39.08µ ± 1%
+geomean                      69.70µ
 
                          │ bench-raw.txt │
                          │     B/op      │
@@ -36,16 +36,16 @@ Service_Update-4              67.00 ± 0%
 Service_Delete-4              7.000 ± 0%
 geomean                       76.18
 
-cpu: Intel(R) Xeon(R) 6973P-C
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
                          │ docs/bench-last.txt │
                          │       sec/op        │
-Service_Create-4                  32.24µ ±  1%
-Service_List_Empty-4              18.50µ ± 12%
-Service_List_1000Items-4          2.323m ±  3%
-Service_Get-4                     20.36µ ±  8%
-Service_Update-4                  45.57µ ± 10%
-Service_Delete-4                  26.54µ ±  3%
-geomean                           56.95µ
+Service_Create-4                   37.56µ ± 1%
+Service_List_Empty-4               20.49µ ± 2%
+Service_List_1000Items-4           2.944m ± 1%
+Service_Get-4                      23.38µ ± 7%
+Service_Update-4                   52.64µ ± 2%
+Service_Delete-4                   30.81µ ± 2%
+geomean                            66.42µ
 
                          │ docs/bench-last.txt │
                          │        B/op         │
